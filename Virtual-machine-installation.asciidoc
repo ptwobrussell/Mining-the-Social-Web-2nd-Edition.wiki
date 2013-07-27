@@ -1,0 +1,129 @@
+This article walks through the Mining The Social Web 2nd Edition VM installation experience. 
+
+Following these steps results in a running VM where you can open your browser and visit _http://0.0.0.0:8888_ and start mining the social web without worrying about any time-consuming software configuration! 
+
+=== Conventions used
+Italic::
+  _Ital_ indicates new terms, URLs, email addresses, filenames, and file extensions. 
++Constant width+::
+  +CW+ is used for program listings, as well as within paragraphs to refer to program elements
+  such as variable or function names, databases, data types, environment variables,
+  statements, and keywords.
+*+Constant width bold+*::
+  *+CWB+* shows commands or other text that should be typed literally by the user.
++_Constant width italic_+::
+  +_CWI_+ shows text that should be replaced with user-supplied values or by values determined
+  by context.
+
+=== Installation & Startup Experience
+
+==== Install the required software
+
+As of 7/26 was:
+
+* Virtualbox 4.2.16 _https://www.virtualbox.org/wiki/Downloads_
+* Vagrant 1.2.5 _http://downloads.vagrantup.com/tags/v1.2.5_
+
+==== Download the code from Github
+Go to the Mining the Social Web 2nd Edition Github site _https://github.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition_, scroll all the way to the right, and click the Download ZIP button.
+
+Git users can skip ahead if by cloning _https://github.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition.git_
+
+==== Navigate to the zip file and unzip it
+My browser downloaded the zip file to the default directory _/Users/myUsername/Downloads_
+
+When I open up Terminal in OS X, it starts me in _/Users/myUsername_ so I need to cd to Downloads. If you download the file to another location, you'll have to navigate there.
+
++~ $ *cd* _Downloads/_+
+
+This command confirms that the file exists.
+
++Downloads $ *ls Mining-the-Social-Web-2nd-Edition-master.zip*+
+----
+Mining-the-Social-Web-2nd-Edition-master.zip
+----
+
++Downloads $ *unzip Mining-the-Social-Web-2nd-Edition-master.zip*+
+----
+Archive:  Mining-the-Social-Web-2nd-Edition-master.zip
+662a8ed30d93966ccef478516974ea6e17133f9b
+   creating: Mining-the-Social-Web-2nd-Edition-master/
+  inflating: Mining-the-Social-Web-2nd-Edition-master/.gitignore
+  inflating: Mining-the-Social-Web-2nd-Edition-master/Berksfile
+  inflating: Mining-the-Social-Web-2nd-Edition-master/LICENSE.txt
+  inflating: Mining-the-Social-Web-2nd-Edition-master/README.md
+...
+   creating: Mining-the-Social-Web-2nd-Edition-master/ipynb/resources/ch08-semanticweb/
+  inflating: Mining-the-Social-Web-2nd-Edition-master/ipynb/resources/ch08-semanticweb/chuck-norris.n3
+   creating: Mining-the-Social-Web-2nd-Edition-master/ipynb/resources/ch09-twittercookbook/
+ extracting: Mining-the-Social-Web-2nd-Edition-master/ipynb/resources/ch09-twittercookbook/empty
+  inflating: Mining-the-Social-Web-2nd-Edition-master/mtsw2e-requirements.txt
+----
+
+cd into the _Mining-the-Social-Web-2nd-Edition-master_ folder and take a look at what files are there with the following command. You should see the output below.
+
++Downloads $ *cd Mining-the-Social-Web-2nd-Edition-master/*+
+
++Downloads/Mining-the-Social-Web-2nd-Edition-master $ *ls*+
+----
+Berksfile               README.md               deploy                  mtsw2e-requirements.txt
+LICENSE.txt             Vagrantfile             ipynb
+----
+
+
+==== Install the Vagrant berkshelf plugin
+
++Downloads/Mining-the-Social-Web-2nd-Edition-master $ *vagrant plugin install vagrant-berkshelf*+ 
+----
+Installing the 'vagrant-berkshelf' plugin. This can take a few minutes...
+Installed the plugin 'vagrant-berkshelf (1.3.3)'!
+----
+
+
+==== Start the vagrant VM
+This step is dependent on your bandwidth for downloading the VM base image and can take up to half an hour. 
+
+If you're running Windows 32-bit, edit lines 5 and 6 of your Vagrantfile to have these two settings: 
+----
+config.vm.box = "precise32" 
+config.vm.box_url = "http://files.vagrantup.com/precise32.box"
+----
+
+This is the last command you'll need to enter in your terminal to install and run the VM. After you hit enter, Vagrant will create the exact environment that the author and testers had on their computers.
+
++Downloads/Mining-the-Social-Web-2nd-Edition-master $ *vagrant up*+
+----
+Bringing machine 'default' up with 'virtualbox' provider...
+[default] Importing base box 'precise64'...[default] Matching MAC address for NAT networking...
+[default] Setting the name of the VM...
+[default] Clearing any previously set forwarded ports...
+[Berkshelf] Updating Vagrant's berkshelf: '/Users/jwsy/.berkshelf/default/vagrant/berkshelf-20130726-29268-x91s5y-default'
+...
+[2013-07-27T03:51:24+00:00] INFO: runit_service[ipython] enabled
+[2013-07-27T03:51:24+00:00] INFO: Chef Run complete in 2597.663241 seconds
+[2013-07-27T03:51:24+00:00] DEBUG: Cleaning the checksum cache
+[2013-07-27T03:51:24+00:00] INFO: Running report handlers
+[2013-07-27T03:51:24+00:00] INFO: Report handlers complete
+[2013-07-27T03:51:24+00:00] DEBUG: Exiting
+----
+
+Congratulations! The VM is set up and you can open your browser to http://0.0.0.0:8888 and enjoy mining the social web!
+
+=== Running your VM
+
+If you're going to take a break from mining the social web, it may be a good idea to save the state of the VM. It takes under 10 seconds to suspend and save the state, and under 15 seconds to wake the VM back up.
+
+Use the +*vagrant suspend*+ command to save the current running state of your virtual machine and stop it. To resume working again, simply issue a +*vagrant resume*+ command. You can also use +*vagrant halt*+ as a way to stop the virtual machine. Additional documentation on operating vagrant can be found in Vagrant's documentation online _http://docs.vagrantup.com/v2/getting-started/_.
+
++Downloads/Mining-the-Social-Web-2nd-Edition-master $ *vagrant suspend*+
+----
+[default] Saving VM state and suspending execution...
+----
+
++Downloads/Mining-the-Social-Web-2nd-Edition-master $ *vagrant resume*+
+----
+[default] Resuming suspended VM...
+[default] Booting VM...
+[default] Waiting for VM to boot. This can take a few minutes.
+[default] VM booted and ready for use!
+----
