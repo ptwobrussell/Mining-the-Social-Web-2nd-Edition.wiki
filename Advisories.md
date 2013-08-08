@@ -1,4 +1,12 @@
-## 7 August 2013 - An Important Note to Mac OS X Virtual Machine Users
+## 7 August 2013 - A Note to Users with 32-bit systems
+
+It appears that the precise32 image that users with 32-bit systems should use for their Vagrant base image installs Java in a somewhat unexpected location, so the installation of `jpype` (one of the 3rd party dependencies that is handled by the virtual machine) currently fails. 
+
+The workaround is rather simple, but needs to be tested before it is rolled out so that no regressions occur. If you are a user with a 32-bit system and need support before a fix is in place (estimated turnaround time on the fix is not later than 11 August), please reach out on Twitter, Facebook, or here on GitHub. 
+
+Hopefully, this affects a relatively small number of users. A update will be added to this advisory reflecting that it is no longer an issue once the problem is fixed in the GitHub repository.
+
+## 7 August 2013 - A Note to Mac OS X Virtual Machine Users
 
 In order for Mac OS X users to complete the `vagrant plugin install vagrant-berkshelf` step of the setup process, it turns out you need to have a developer tool that compiles C-based source code called `gcc` on your machine. The reason is because `vagrant-berkshelf` has dependencies that require C code to be compiled behind the scenes. 
 
@@ -17,7 +25,7 @@ An annotation is added to the YouTube video and the Appendix A instructions are 
 
 As always, reach out on Twitter, Facebook, or here on GitHub if you need help.
 
-## 26 July 2013 - An Important Note to Virtual Machine Users
+## 26 July 2013 - An Important Note to All Virtual Machine Users
 
 A significant pull request was merged in on July 26, 2013 around 9pm (CST) that provides an enhancement to the way the book's Vagrant-based virtual machine is configured. If you were an adopter of the book's virtual machine on or before 26 July 2013, you will probably want to do complete the following steps to get in a good spot for moving forward with the code. If you pulled the code after July 26, this advisory will not affect you.
 
