@@ -1,3 +1,22 @@
+## 7 August 2013 - An Important Note to Mac OS X Virtual Machine Users
+
+In order for Mac OS X users to complete the `vagrant plugin install vagrant-berkshelf` step of the setup process, it turns out you need to have a developer tool that compiles C-based source code called `gcc` on your machine. The reason is because `vagrant-berkshelf` has dependencies that require C code to be compiled behind the scenes. 
+
+If you are a developer and have XCode or Homebrew installed, there is a good chance that you may already have `gcc` on your machine and need to do nothing, or you might be technically inclined to go about acquiring it in your own preferred way. However, if you use a Mac and are not a developer and haven't installed developer tools such as the command line tools that come with XCode or a gcc toolchain from Homebrew, you will experience an error in trying to install `vagrant-berkshelf`, which prevents you from ever completing a successful `vagrant up`.
+
+Fortunately, the fix is simple, although it does involve the one extra step of getting `gcc` on your machine. By far, the simplest route is by installing it from the [osx-gcc-installer](https://github.com/kennethreitz/osx-gcc-installer/downloads). Just download the package file, follow along with the wizard, and then complete the installation of your `vagrant-berkshelf` plugin. That's all.
+
+However, be sure that don't already have `gcc` installed before installing this additional package. You'll know that you don't have it because your attempt to install the plugin will have failed, and you'll have gotten directed to this advisory, or because you'll have proactively typed `gcc` in a terminal before attempting any installation and get a result back to the effect of "gcc: fatal error: no input files", which indicates that you **do** have gcc on your system
+
+Other options for getting the developer tools involve a little bit of work that you can read about [here](https://github.com/kennethreitz/osx-gcc-installer#osx-gcc-installer).
+
+
+This advisory does not affect Linux or Windows users. If you are a Linux developer, then it is almost guaranteed that you have `gcc` (or know how to get it), and it turns out that Vagrant for Windows ships with an embedded version of `gcc`. 
+
+An annotation is added to the YouTube video and the Appendix A instructions are updated to reflect this advisory.
+
+As always, reach out on Twitter, Facebook, or here on GitHub if you need help.
+
 ## 26 July 2013 - An Important Note to Virtual Machine Users
 
 A significant pull request was merged in on July 26, 2013 around 9pm (CST) that provides an enhancement to the way the book's Vagrant-based virtual machine is configured. If you were an adopter of the book's virtual machine on or before 26 July 2013, you will probably want to do complete the following steps to get in a good spot for moving forward with the code. If you pulled the code after July 26, this advisory will not affect you.
