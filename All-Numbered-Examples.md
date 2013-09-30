@@ -1,3 +1,5 @@
+# Mining the Social Web, 2nd Edition - All Numbered Examples
+
 ## Chapter 1 - Mining Twitter
 
 * [Example 1. Authorizing an application to access Twitter account data](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-1.-Authorizing-an-application-to-access-Twitter-account-data)
