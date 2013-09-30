@@ -10,6 +10,8 @@ I've also done a little bit of extra work this evening to add a couple of enhanc
 
 * All numbered examples in IPython Notebooks can now be anchor-linked now that example titles are converted to "header" cells as opposed to being "markdown" cells. Previously, the best that we could do was to refer to a particular example number in a notebook and link to the page. Now, however, we can refer to a particular example and link directly to it. To illustrate how this works, click on the link for [Example 9-3](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%209%20-%20Twitter%20Cookbook.html#Example-3.-Discovering-the-trending-topics). From within the source code repository, you just navigate to the HTML file, view the "raw" source, and then remove the first "." in the URL so that the domain is "rawgithub" as opposed to "raw.github". From there, you just click on the corresponding heading to get the link to the particular example of interest.
 
+* All numbered examples are available at [[Numbered Examples]] as convenient catalog page.
+
 Thoughts and comments are always welcome
 
 Enjoy!
