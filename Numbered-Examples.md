@@ -1,6 +1,6 @@
 # Mining the Social Web, 2nd Edition - All Numbered Examples
 
-This page provides a convenient catalog of all numbered examples that are included in the IPython Notebooks as part of this GitHub repository.
+This page provides a convenient catalog of all numbered examples that are included in the IPython Notebooks as part of this GitHub repository. Be sure to visit http://MiningTheSocialWeb.com for more updates, example code, and long-form content that didn't make it into the book...
 
 ## Chapter 1 - Mining Twitter
 
