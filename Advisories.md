@@ -12,7 +12,7 @@ I've also done a little bit of extra work this evening to add a couple of enhanc
 
 * All numbered examples are available at [[Numbered Examples]] as convenient catalog page.
 
-Thoughts and comments are always welcome
+Thoughts and comments are always welcome.
 
 Enjoy!
 
