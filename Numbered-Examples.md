@@ -3,7 +3,6 @@
 This page provides a convenient catalog of all numbered examples that are included in the IPython Notebooks as part of this GitHub repository. Be sure to visit http://MiningTheSocialWeb.com for more updates, example code, and long-form content that didn't make it into the book...
 
 ## Chapter 1 - Mining Twitter
-
 * [Example 1. Authorizing an application to access Twitter account data](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-1.-Authorizing-an-application-to-access-Twitter-account-data)
 * [Example 2. Retrieving trends](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-2.-Retrieving-trends)
 * [Example 3. Displaying API responses as pretty-printed JSON](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-3.-Displaying-API-responses-as-pretty-printed-JSON)
@@ -18,8 +17,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 12. Plotting frequencies of words](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-12.-Plotting-frequencies-of-words)
 * [Example 13. Generating histograms of words, screen names, and hashtags](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-13.-Generating-histograms-of-words,-screen-names,-and-hashtags)
 * [Example 14. Generating a histogram of retweet counts](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%201%20-%20Mining%20Twitter.html#Example-14.-Generating-a-histogram-of-retweet-counts)
-## Chapter 2 - Mining Facebook
 
+## Chapter 2 - Mining Facebook
 * [Example 1. Making Graph API requests over HTTP](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-1.-Making-Graph-API-requests-over-HTTP)
 * [Example 2. Querying the Graph API with Python](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-2.-Querying-the-Graph-API-with-Python)
 * [Example 3. Results for a Graph API query for Mining the Social Web](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-3.-Results-for-a-Graph-API-query-for-Mining-the-Social-Web)
@@ -36,8 +35,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 14. Finding and analyzing cliques in a graph of mutual friendships](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-14.-Finding-and-analyzing-cliques-in-a-graph-of-mutual-friendships)
 * [Example 15. Serializing a NetworkX graph to a file for consumption by D3](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-15.-Serializing-a-NetworkX-graph-to-a-file-for-consumption-by-D3)
 * [Example 16. Visualizing a mutual friendship graph with D3](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%202%20-%20Mining%20Facebook.html#Example-16.-Visualizing-a-mutual-friendship-graph-with-D3)
-## Chapter 3 - Mining LinkedIn
 
+## Chapter 3 - Mining LinkedIn
 * [Example 1. Using LinkedIn OAuth credentials to receive an access token suitable for development and accessing your own data](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-1.-Using-LinkedIn-OAuth-credentials-to-receive-an-access-token-suitable-for-development-and-accessing-your-own-data)
 * [Example 2. Retrieving your LinkedIn connections and storing them to disk](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-2.-Retrieving-your-LinkedIn-connections-and-storing-them-to-disk)
 * [Example 3. Pretty-printing your LinkedIn connections' data](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-3.-Pretty-printing-your-LinkedIn-connections'-data)
@@ -51,8 +50,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 11. Using NLTK to compute bigrams](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-11.-Using-NLTK-to-compute-bigrams)
 * [Example 12. Clustering job titles using a greedy heuristic](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-12.-Clustering-job-titles-using-a-greedy-heuristic)
 * [Example 13. Clustering your LinkedIn professional network based upon the locations of your connections and emitting KML output for visualization with Google Earth](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%203%20-%20Mining%20LinkedIn.html#Example-13.-Clustering-your-LinkedIn-professional-network-based-upon-the-locations-of-your-connections-and-emitting-KML-output-for-visualization-with-Google-Earth)
-## Chapter 4 - Mining Google+
 
+## Chapter 4 - Mining Google+
 * [Example 1. Searching for a person with the Google+ API](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-1.-Searching-for-a-person-with-the-Google+-API)
 * [Example 2. Displaying Google+ avatars in IPython Notebook provides a quick way to disambiguate the search results and discover the person you are looking for](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-2.-Displaying-Google+-avatars-in-IPython-Notebook-provides-a-quick-way-to-disambiguate-the-search-results-and-discover-the-person-you-are-looking-for)
 * [Example 3. Fetching recent activities for a particular Google+ user](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-3.-Fetching-recent-activities-for-a-particular-Google+-user)
@@ -65,8 +64,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 10. Finding similar documents using cosine similarity](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-10.-Finding-similar-documents-using-cosine-similarity)
 * [Example 11. Using NLTK to compute bigrams and collocations for a sentence](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-11.-Using-NLTK-to-compute-bigrams-and-collocations-for-a-sentence)
 * [Example 12. Using NLTK to compute collocations in a similar manner to the nltk.Text.collocations demo functionality](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%204%20-%20Mining%20Google+.html#Example-12.-Using-NLTK-to-compute-collocations-in-a-similar-manner-to-the-nltk.Text.collocations-demo-functionality)
-## Chapter 5 - Mining Web Pages
 
+## Chapter 5 - Mining Web Pages
 * [Example 1. Using boilerpipe to extract the text from a web page](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-1.-Using-boilerpipe-to-extract-the-text-from-a-web-page)
 * [Example 2. Using feedparser to extract the text (and other fields) from an RSS or Atom feed](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-2.-Using-feedparser-to-extract-the-text-(and-other-fields)-from-an-RSS-or-Atom-feed)
 * [Example 3. Pseudocode for a breadth-first search](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-3.-Pseudocode-for-a-breadth-first-search)
@@ -77,8 +76,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 8. Extracting entities from a text with NLTK](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-8.-Extracting-entities-from-a-text-with-NLTK)
 * [Example 9. Discovering interactions between entities](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-9.-Discovering-interactions-between-entities)
 * [Example 10. Visualizing interactions between entities with HTML output](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%205%20-%20Mining%20Web%20Pages.html#Example-10.-Visualizing-interactions-between-entities-with-HTML-output)
-## Chapter 6 - Mining Mailboxes
 
+## Chapter 6 - Mining Mailboxes
 * [Example 1. Converting a toy mailbox to JSON](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-1.-Converting-a-toy-mailbox-to-JSON)
 * [Example 2. Converting the Enron corpus to a standardized mbox format](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-2.-Converting-the-Enron-corpus-to-a-standardized-mbox-format)
 * [Example 3. Converting an mbox to a JSON structure suitable for import into MongoDB](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-3.-Converting-an-mbox-to-a-JSON-structure-suitable-for-import-into-MongoDB)
@@ -97,8 +96,8 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 16. Rendering time series results as a nicely displayed table](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-16.-Rendering-time-series-results-as-a-nicely-displayed-table)
 * [Example 17. Connecting to Gmail with Xoauth](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-17.-Connecting-to-Gmail-with-Xoauth)
 * [Example 18. Query your Gmail inbox and store the results as JSON](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%206%20-%20Mining%20Mailboxes.html#Example-18.-Query-your-Gmail-inbox-and-store-the-results-as-JSON)
-## Chapter 7 - Mining GitHub
 
+## Chapter 7 - Mining GitHub
 * [Example 1. Programmatically obtaining a personal API access token for accessing GitHub's API](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-1.-Programmatically-obtaining-a-personal-API-access-token-for-accessing-GitHub's-API)
 * [Example 2. Making direct HTTP requests to GitHub's API](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-2.-Making-direct-HTTP-requests-to-GitHub's-API)
 * [Example 3. Using PyGithub to query for stargazers of a particular repository](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-3.-Using-PyGithub-to-query-for-stargazers-of-a-particular-repository)
@@ -115,14 +114,14 @@ This page provides a convenient catalog of all numbered examples that are includ
 * [Example 14. Updating the graph to include nodes for programming languages](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-14.-Updating-the-graph-to-include-nodes-for-programming-languages)
 * [Example 15. Sample queries for the final graph](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-15.-Sample-queries-for-the-final-graph)
 * [Example 16. Graph visualization of the social network for the original interest graph](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%207%20-%20Mining%20GitHub.html#Example-16.-Graph-visualization-of-the-social-network-for-the-original-interest-graph)
-## Chapter 8 - Mining the Semantically Marked-Up Web
 
+## Chapter 8 - Mining the Semantically Marked-Up Web
 * [Example 1. Extracting geo-microformatted data from a Wikipedia page](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%208%20-%20Mining%20the%20Semantically%20Marked-Up%20Web.html#Example-1.-Extracting-geo-microformatted-data-from-a-Wikipedia-page)
 * [Example 2. Displaying geo-microformats with Google Maps in IPython Notebook](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%208%20-%20Mining%20the%20Semantically%20Marked-Up%20Web.html#Example-2.-Displaying-geo-microformats-with-Google-Maps-in-IPython-Notebook)
 * [Example 3. Extracting hRecipe data from a web page](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%208%20-%20Mining%20the%20Semantically%20Marked-Up%20Web.html#Example-3.-Extracting-hRecipe-data-from-a-web-page)
 * [Example 4. Parsing hReview-aggregate microformat data for a recipe](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%208%20-%20Mining%20the%20Semantically%20Marked-Up%20Web.html#Example-4.-Parsing-hReview-aggregate-microformat-data-for-a-recipe)
-## Chapter 9 - Twitter Cookbook
 
+## Chapter 9 - Twitter Cookbook
 * [Example 1. Accessing Twitter's API for development purposes](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%209%20-%20Twitter%20Cookbook.html#Example-1.-Accessing-Twitter's-API-for-development-purposes)
 * [Example 2. Doing the OAuth dance to access Twitter's API for production purposes](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%209%20-%20Twitter%20Cookbook.html#Example-2.-Doing-the-OAuth-dance-to-access-Twitter's-API-for-production-purposes)
 * [Example 3. Discovering the trending topics](https://rawgithub.com/ptwobrussell/Mining-the-Social-Web-2nd-Edition/master/ipynb/html/Chapter%209%20-%20Twitter%20Cookbook.html#Example-3.-Discovering-the-trending-topics)
