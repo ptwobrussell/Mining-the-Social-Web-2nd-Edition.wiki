@@ -1,0 +1,1 @@
+Even I finished the installation within the directory contains Vagrantfile, It still failed to show me the Mining-the-Social-Web-2nd-Edition instructions when I opened localhost:8888.
