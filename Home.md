@@ -5,4 +5,5 @@ This wiki acts as a point of collaboration for social web miners to share experi
 * [[Advisories]] - An archive of notes from the maintainer of this repository that may be of particular interest such as disruptive commits, changes to default configurations, etc.
 * [[Numbered Examples]] - All numbered examples from the IPython Notebooks rendered as HTML pages
 * [[Useful Links]] - A page of links to useful online resources such as articles, YouTube videos, Twitter accounts, etc.
+* [[Troubleshooting]] - Some tips for overcoming common problems experienced during the provisioning of the virtual machine, etc.
 * _Add a new page here by editing this page..._
