@@ -1,3 +1,27 @@
+27 January 2014 - A Note for Users of Twitter's Streaming API
+
+Late last week, a reader reported an issue with [Twitter's Streaming API as illustrated in Example 9-8](http://bit.ly/1aDeMp5) with the symptom that no data was ever returned from the stream. As it turns out, this issue was related to [a recent breaking API change imposed by Twitter](https://dev.twitter.com/discussions/24239) that's related to Twitter now requiring HTTPS for all API traffic. 
+
+As a result of this breaking API change, the `twitter` Python package that's used throughout the examples needs updated in order for Example 9-8 to work again. _However, all other examples that don't make use of the Streaming API should be unaffected and work fine in the meanwhile._
+
+
+You can read more about the situation along with a fine workaround [here](http://bit.ly/1aDeUVw) with the basic workaround being the following simple steps:
+
+* First, restart your notebook's kernel to make sure that you have a clean working session. From the menubar, click "Kernel" => "Restart"
+
+* Next, create a new notebook cell with the following "Bash magic" contents, and execute it:
+
+```bash
+%%bash
+sudo pip install --upgrade git+https://github.com/adonoho/twitter.git@db751260f733ed5f7833dc4b186717934ff18ebe#egg=adonoho-pr-fix-stream-db751260f733ed5f7833dc4b186717934ff18ebe
+```
+
+Assuming the standard output you see from executing that cell doesn't contain any kind of error (and it shouldn't), you should now have a `twitter` package installed that is capable of properly interfacing with the Streaming API by adopting the patch from https://github.com/sixohsix/twitter/pull/196.
+
+Once a final patch is adopted by the `twitter` package, I'll update the pip requirements file (mtsw2e-requirements.txt) to reflect the change so that Example 9-8 will "just work" again without any additional intervention, and I'll also update this advisory with strikethrough to reflect its final resolution.
+
+Thanks for your patience, and I apologize if this issue has inconvenienced you in any way.
+
 ## 30 September 2013 - A Note to All Users
 
 Earlier in the week, I approved the final manuscript of _Mining the Social Web, 2nd Edition_! The O'Reilly catalog, Amazon, and other retailers should soon show the 2nd Edition as being "in stock," and I hope to more officially launch the book at Strata/Hadoop World in NYC the last week of October. I hope you can drop by the O'Reilly Media booth so that I can sign your copy if you are able to attend. 
