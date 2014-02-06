@@ -1,7 +1,6 @@
 ## ~~27 January 2014 - A Note for Users of Twitter's Streaming API~~
 
-Update 6 Feb 2014: This issue is now resolved. See c2b67886a4d0a833f26c5dfe7dc1a9bda75b6706 for details.
-
+**Update 6 Feb 2014**: This issue is now resolved. See c2b67886a4d0a833f26c5dfe7dc1a9bda75b6706 for details.
 
 Late last week, a reader reported an issue with [Twitter's Streaming API as illustrated in Example 9-8](http://bit.ly/1aDeMp5) with the symptom that no data was ever returned from the stream. As it turns out, this issue was related to [a recent breaking API change imposed by Twitter](https://dev.twitter.com/discussions/24239) that's related to Twitter now requiring HTTPS for all API traffic. 
 
