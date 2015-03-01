@@ -1,0 +1,1 @@
+I've downloaded VBox and the source code. When I run 'sudo vagrant up', it gets to the chef install and hangs. It eventually dies and http://localhost:8888 shows nothing.
